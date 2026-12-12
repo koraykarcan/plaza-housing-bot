@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "plazabot"
+dynamic = ["version"]
+description = "Open-source monitor for Plaza student housing rentals with Telegram alerts."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [
+    { name = "Plaza Housing Bot contributors" },
+]
+keywords = ["housing", "student-housing", "plaza", "telegram", "bot", "monitor"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: X11 Applications",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = [
+    "requests>=2.33,<3",
+    "platformdirs>=4.0,<5",
+]
+
+[project.optional-dependencies]
+gui = [
+    "Pillow>=12,<14",
+    "pystray>=0.19.5,<0.20; sys_platform != 'darwin'",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "build>=1.2",
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+plazabot = "plazabot.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/koraykarcan/plaza-housing-bot"
+Repository = "https://github.com/koraykarcan/plaza-housing-bot"
+Issues = "https://github.com/koraykarcan/plaza-housing-bot/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+version = { attr = "plazabot.__version__" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "live: tests that query the live Plaza API (skipped by default)",
+]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "B", "UP"]
+ignore = ["E501"]

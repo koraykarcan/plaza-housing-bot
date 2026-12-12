@@ -1,0 +1,115 @@
+{
+  "_metadata": {
+    "page": 0,
+    "limit": 60,
+    "page_count": 1,
+    "total_count": 5
+  },
+  "data": [
+    {
+      "id": 15191,
+      "urlKey": "15191-universittsstrae-114-b0916-bochum",
+      "street": "Universitätsstraße",
+      "houseNumber": "114",
+      "houseNumberAddition": "B09.16",
+      "postalcode": "44799",
+      "land": { "id": 268, "name": "Germany" },
+      "regio": { "id": 48, "name": "Duitsland - Noordrijn-Westfalen" },
+      "municipality": { "id": 17861, "name": "Bochum" },
+      "city": { "id": 5609, "name": "Bochum" },
+      "totalRent": 609.95,
+      "netRent": 450.0,
+      "areaDwelling": 18,
+      "availableFromDate": "2026-05-11T00:00:00.000Z",
+      "closingDate": "2027-05-05T17:00:00.000Z",
+      "dwellingType": { "id": 40, "name": "Studio", "localizedName": "Studio" },
+      "reactionData": {
+        "aangepasteTotaleHuurprijs": 609.95,
+        "aangepasteNettoHuurprijs": 450.0
+      }
+    },
+    {
+      "id": 17809,
+      "urlKey": "17809-bomansplaats-77-c-eindhoven",
+      "street": "Bomansplaats",
+      "houseNumber": "77",
+      "houseNumberAddition": "C",
+      "postalcode": "5611NT",
+      "land": { "id": 524, "name": "Netherlands" },
+      "regio": { "id": 12, "name": "Brabant" },
+      "municipality": { "id": 15800, "name": "Eindhoven" },
+      "city": { "id": 3614, "name": "Eindhoven" },
+      "totalRent": 650.75,
+      "netRent": 510.0,
+      "areaDwelling": 12,
+      "availableFromDate": "2026-12-16T00:00:00.000Z",
+      "closingDate": null,
+      "dwellingType": { "id": 25, "name": "Kamer", "localizedName": "Room" },
+      "reactionData": {
+        "aangepasteTotaleHuurprijs": 650.75,
+        "aangepasteNettoHuurprijs": 510.0
+      }
+    },
+    {
+      "id": 18001,
+      "urlKey": "18001-koenigsallee-12-dusseldorf",
+      "street": "Königsallee <script>alert(1)</script>",
+      "houseNumber": "12",
+      "houseNumberAddition": "",
+      "postalcode": "40212",
+      "land": { "id": 268, "name": "Germany" },
+      "regio": { "id": 48, "name": "NRW" },
+      "municipality": { "id": 19001, "name": "Düsseldorf" },
+      "city": { "id": 6001, "name": "Düsseldorf" },
+      "totalRent": null,
+      "netRent": null,
+      "areaDwelling": null,
+      "availableFromDate": "2026-08-01T00:00:00.000Z",
+      "closingDate": null,
+      "dwellingType": { "id": 40, "name": "Studio", "localizedName": "Studio" },
+      "reactionData": {}
+    },
+    {
+      "id": 18002,
+      "urlKey": "18002-high-rent-amsterdam",
+      "street": "Keizersgracht",
+      "houseNumber": "500",
+      "houseNumberAddition": "A",
+      "postalcode": "1017EK",
+      "land": { "id": 524, "name": "Netherlands" },
+      "regio": { "id": 1, "name": "Noord-Holland" },
+      "municipality": { "id": 15001, "name": "Amsterdam" },
+      "city": { "id": 3174, "name": "Amsterdam" },
+      "totalRent": 1450.0,
+      "netRent": 1200.0,
+      "areaDwelling": 34,
+      "availableFromDate": "2026-07-01T00:00:00.000Z",
+      "closingDate": null,
+      "dwellingType": { "id": 40, "name": "Studio", "localizedName": "Studio" },
+      "reactionData": {
+        "aangepasteTotaleHuurprijs": 1450.0
+      }
+    },
+    {
+      "id": 18003,
+      "urlKey": "18003-missing-city-test",
+      "street": "Molenstraat",
+      "houseNumber": "4",
+      "houseNumberAddition": "",
+      "postalcode": "6211AA",
+      "land": { "id": 524, "name": "Netherlands" },
+      "regio": { "id": 15, "name": "Limburg" },
+      "municipality": { "id": 16000, "name": "Maastricht" },
+      "city": null,
+      "totalRent": 780.0,
+      "netRent": 620.0,
+      "areaDwelling": 22,
+      "availableFromDate": null,
+      "closingDate": null,
+      "dwellingType": null,
+      "reactionData": {
+        "aangepasteTotaleHuurprijs": 780.0
+      }
+    }
+  ]
+}

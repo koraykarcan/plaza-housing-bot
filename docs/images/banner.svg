@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Plaza Housing Bot — Instant Telegram alerts for new Plaza student rentals">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111a"/>
+      <stop offset="52%" stop-color="#0b1824"/>
+      <stop offset="100%" stop-color="#081a1c"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#07111a" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="84%" cy="55%" r="42%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20"/>
+      <stop offset="65%" stop-color="#14b8a6" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#07111a" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="tealAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="55%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f202e" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0b1721" stop-opacity="0.96"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a4c" stroke-width="0.8" stroke-opacity="0.25"/>
+    </pattern>
+
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1280" height="400" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="400" rx="18" fill="url(#glowLeft)"/>
+  <rect width="1280" height="400" rx="18" fill="url(#glowRight)"/>
+
+  <!-- Top & outer subtle border -->
+  <rect x="1" y="1" width="1278" height="398" rx="17" fill="none" stroke="#1e3a4c" stroke-width="1.5" stroke-opacity="0.7"/>
+  <rect x="56" y="0" width="240" height="4" rx="2" fill="url(#tealAccent)"/>
+
+  <!-- Left Emblem: House + Signal Rings -->
+  <g transform="translate(56, 62)">
+    <rect x="0" y="0" width="76" height="76" rx="18" fill="#0d222c" stroke="#14b8a6" stroke-width="1.5" stroke-opacity="0.75"/>
+    <!-- Signal arcs -->
+    <path d="M 52 17 A 16 16 0 0 1 62 28" fill="none" stroke="#2dd4bf" stroke-width="2.2" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 48 23 A 10 10 0 0 1 55 31" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+    <!-- House silhouette -->
+    <path d="M 18 40 L 38 23 L 58 40" fill="none" stroke="#2dd4bf" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 24 37 V 56 H 52 V 37" fill="none" stroke="#e2f8f5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="34" y="44" width="8" height="12" rx="1.5" fill="#10b981"/>
+  </g>
+
+  <!-- Eyebrow pill -->
+  <g transform="translate(152, 62)">
+    <rect x="0" y="0" width="286" height="28" rx="14" fill="#0f292c" stroke="#14b8a6" stroke-width="1" stroke-opacity="0.6"/>
+    <circle cx="16" cy="14" r="4.5" fill="#10b981"/>
+    <text x="30" y="18.5" fill="#5eead4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.1">OPEN SOURCE • PLAZA MONITOR</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="152" y="138" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.8">Plaza Housing Bot</text>
+
+  <!-- Tagline -->
+  <text x="56" y="196" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">
+    Watches Plaza student housing listings and sends instant
+  </text>
+  <text x="56" y="226" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">
+    Telegram alerts for <tspan fill="#34d399" font-weight="600">any city or country</tspan> you choose.
+  </text>
+
+  <!-- Accent divider line -->
+  <rect x="56" y="256" width="92" height="3.5" rx="2" fill="url(#tealAccent)"/>
+
+  <!-- Feature Pills -->
+  <g transform="translate(56, 286)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">
+    <rect x="0" y="0" width="166" height="38" rx="10" fill="#0f222e" stroke="#1f4254" stroke-width="1.2"/>
+    <circle cx="18" cy="19" r="4" fill="#2dd4bf"/>
+    <text x="31" y="24" fill="#e2e8f0">CLI &amp; Desktop GUI</text>
+
+    <rect x="180" y="0" width="184" height="38" rx="10" fill="#0f222e" stroke="#1f4254" stroke-width="1.2"/>
+    <circle cx="198" cy="19" r="4" fill="#10b981"/>
+    <text x="211" y="24" fill="#e2e8f0">Live City Discovery</text>
+
+    <rect x="378" y="0" width="174" height="38" rx="10" fill="#0f222e" stroke="#1f4254" stroke-width="1.2"/>
+    <circle cx="396" cy="19" r="4" fill="#34d399"/>
+    <text x="409" y="24" fill="#e2e8f0">Rent &amp; Area Filters</text>
+  </g>
+
+  <!-- Footer command hint -->
+  <text x="56" y="362" fill="#64748b" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="13.5">
+    $ plazabot locations   •   $ plazabot check --city Bochum   •   $ plazabot run
+  </text>
+
+  <!-- Right Side: Stylized Alert Preview Card -->
+  <g transform="translate(768, 54)" filter="url(#cardShadow)">
+    <rect x="0" y="0" width="456" height="292" rx="18" fill="url(#cardBg)" stroke="#1d4454" stroke-width="1.4"/>
+    <!-- Left vertical teal accent bar inside card -->
+    <rect x="0" y="20" width="4.5" height="252" rx="2" fill="url(#tealAccent)"/>
+
+    <!-- Card header -->
+    <circle cx="28" cy="34" r="6" fill="#10b981"/>
+    <text x="44" y="39" fill="#5eead4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.6">NEW LISTING ALERT</text>
+    <rect x="358" y="21" width="76" height="24" rx="12" fill="#0d2e29" stroke="#10b981" stroke-width="1" stroke-opacity="0.6"/>
+    <text x="396" y="37" text-anchor="middle" fill="#34d399" font-family="'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">LIVE</text>
+
+    <line x1="24" y1="58" x2="432" y2="58" stroke="#1e3a4c" stroke-width="1"/>
+
+    <!-- Listing Title & City -->
+    <text x="24" y="92" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Universitätsstraße 114</text>
+    <text x="24" y="118" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15">Bochum, Germany  •  Studio</text>
+
+    <!-- Metric boxes -->
+    <g transform="translate(24, 140)">
+      <rect x="0" y="0" width="194" height="62" rx="11" fill="#091520" stroke="#1b3949" stroke-width="1"/>
+      <text x="14" y="23" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">TOTAL RENT</text>
+      <text x="14" y="48" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">€609.95 / mo</text>
+
+      <rect x="210" y="0" width="198" height="62" rx="11" fill="#091520" stroke="#1b3949" stroke-width="1"/>
+      <text x="224" y="23" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">AREA &amp; AVAILABILITY</text>
+      <text x="224" y="48" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700">18 m²  •  May 2026</text>
+    </g>
+
+    <!-- Action CTA Bar -->
+    <g transform="translate(24, 224)">
+      <rect x="0" y="0" width="408" height="44" rx="10" fill="url(#tealAccent)"/>
+      <text x="204" y="27.5" text-anchor="middle" fill="#04221f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800">Open Direct Listing on Plaza  →</text>
+    </g>
+  </g>
+</svg>

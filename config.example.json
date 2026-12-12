@@ -1,0 +1,27 @@
+{
+  "telegram_token": "123456789:replace-me-with-your-botfather-token",
+  "admin_chat_id": "987654321",
+  "users": [
+    {
+      "id": "111222333",
+      "name": "Roommate"
+    }
+  ],
+  "check_interval": 60,
+  "locations": {
+    "everywhere": false,
+    "countries": [],
+    "cities": [
+      "Eindhoven",
+      "Bochum"
+    ]
+  },
+  "filters": {
+    "max_total_rent": 950,
+    "min_area": 18,
+    "dwelling_types": [
+      "Studio",
+      "Room"
+    ]
+  }
+}
