@@ -221,7 +221,3 @@ Create `/data/config.json` with your location and filter settings first (you can
 - **TLS & timeouts:** TLS certificate verification is always enabled and every HTTP call uses an explicit timeout.
 
 To report a security issue, please see [`SECURITY.md`](../SECURITY.md).
-
----
-
-The header photo in the README is AI-generated.
