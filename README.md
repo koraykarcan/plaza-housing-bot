@@ -1,4 +1,4 @@
-<img src="docs/images/banner.svg" alt="Plaza Housing Bot" width="100%">
+<img src="docs/images/header.jpg" alt="A cargo bike loaded with a mattress, a lamp and a plant on a Dutch street" width="100%">
 
 # Plaza Housing Bot
 
